@@ -1,0 +1,114 @@
+storage:
+  type: sqlite
+  sqlite:
+    file: data.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: agunlukodul
+    username: root
+    password: password
+    parameters: "useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+
+settings:
+  claim-interval-hours: 24
+  streak-reset-hours: 48
+
+menu:
+  title: "&8ɢᴜɴʟᴜᴋ ᴏᴅᴜʟ"
+  size: 27
+  reward-slots: [11, 12, 13, 14, 15, 16, 17]
+  text:
+    status:
+      claimed: "&#22FF00ᴀʟɪɴᴅɪ"
+      available: "&#22FF00ᴀʟɪɴᴀʙɪʟɪʀ"
+      waiting: "&#FFD900ʙᴇᴋʟᴇᴍᴇᴅᴇ"
+      locked: "&#FF1F00ᴋɪʟɪᴛʟɪ"
+  items:
+    filler:
+      material: GRAY_STAINED_GLASS_PANE
+      name: " "
+      fill-empty: true
+      slots: []
+  static-items:
+    info:
+      material: BOOK
+      name: "&#22FF00&lɢᴜɴʟᴜᴋ ᴏᴅᴜʟ ʙɪʟɢɪsɪ"
+      lore:
+        - "&#FFFFFFʜᴇʀ ɢᴜɴ ʙᴜʀᴀʏᴀ ᴜɢʀᴀ ᴠᴇ ᴇꜱꜱɪᴢ."
+        - "&#FFFFFFᴏᴅᴜʟʟᴇʀɪɴɪ ᴋᴀᴘ ꜱᴀᴋɪɴ ᴜɴᴜᴛᴀʏɪᴍ ᴅᴇᴍᴇ"
+      slots: [9]
+  reward-item:
+    states:
+      claimed:
+        material: MINECART
+        name: "&#22FF00%day%. ɢᴜɴᴜɴ ᴏᴅᴜʟᴜ"
+        lore:
+          - "&#FFFFFFᴅᴜʀᴜᴍ: %status%"
+          - "&#FFFFFFʙᴜ ᴏᴅᴜʟᴜ ᴅᴀʜᴀ ᴏɴᴄᴇ ᴀʟᴅɪɴ."
+          - "&8ᴛɪᴋʟᴀɴᴀᴍᴀᴢ"
+      available:
+        material: CHEST_MINECART
+        name: "&#22FF00%day%. ɢᴜɴᴜɴ ᴏᴅᴜʟᴜ"
+        lore:
+          - "&#FFFFFFᴅᴜʀᴜᴍ: %status%"
+          - "&#FFFFFFᴛɪᴋʟᴀ ᴠᴇ ᴏᴅᴜʟᴜ ʜᴇᴍᴇɴ ᴀʟ."
+      waiting:
+        material: CHEST_MINECART
+        name: "&#22FF00%day%. ɢᴜɴᴜɴ ᴏᴅᴜʟᴜ"
+        lore:
+          - "&#FFFFFFᴅᴜʀᴜᴍ: %status%"
+          - "&#FFFFFFᴋᴀʟᴀɴ sᴜʀᴇ: &f%remaining%"
+          - "&8ʙᴜɢᴜɴʟᴜᴋ ʙᴇᴋʟᴇᴍᴇᴅᴇsɪɴ"
+      locked:
+        material: CHEST_MINECART
+        name: "&#22FF00%day%. ɢᴜɴᴜɴ ᴏᴅᴜʟᴜ"
+        lore:
+          - "&#FFFFFFᴅᴜʀᴜᴍ: %status%"
+          - "&#FFFFFFᴏɴᴄᴇᴋɪ ɢᴜɴʟᴇʀɪ ᴛᴀᴍᴀᴍʟᴀ."
+
+messages:
+  prefix: "&#22FF00&lɢᴜɴʟᴜᴋᴏᴅᴜʟ &8> &r"
+  claim-success: "&#22FF00ɢᴜɴʟᴜᴋ ᴏᴅᴜʟᴜɴᴜ ᴀʟᴅɪɴ. ɢᴜɴ: &#FFFFFF%day% &#22FF00| sᴛʀᴇᴀᴋ: &#FFFFFF%streak%"
+  claim-not-ready: "&#FFFFFFᴏᴅᴜʟ ʜᴀᴢɪʀ ᴅᴇɢɪʟ. ᴋᴀʟᴀɴ: &f%remaining%"
+  no-rewards-configured: "&#FFFFFFʜɪᴄ ᴏᴅᴜʟ ᴀʏᴀʀʟᴀɴᴍᴀᴍɪs."
+  reward-not-found: "&#FFFFFFᴏᴅᴜʟ ʙᴜʟᴜɴᴀᴍᴀᴅɪ."
+  no-permission: "&#FFFFFFʙᴜɴᴜɴ ɪᴄɪɴ ʏᴇᴛᴋɪɴ ʏᴏᴋ."
+  only-player: "&#FFFFFFʙᴜ ᴋᴏᴍᴜᴛ sᴀᴅᴇᴄᴇ ᴏʏᴜɴᴄᴜʟᴀʀ ɪᴄɪɴ."
+  unknown-subcommand: "&#FFFFFFʙɪʟɪɴᴍᴇʏᴇɴ ᴀʟᴛ ᴋᴏᴍᴜᴛ."
+  console-needs-player: "&#FFFFFFᴋᴏɴsᴏʟᴅᴀɴ ᴋᴜʟʟᴀɴɪʀᴋᴇɴ ᴏʏᴜɴᴄᴜ ʙᴇʟɪʀᴛ."
+  player-not-found: "&#FFFFFFᴏʏᴜɴᴄᴜ ʙᴜʟᴜɴᴀᴍᴀᴅɪ."
+  menu-opened-other: "&#22FF00ᴍᴇɴᴜ ᴀᴄɪʟᴅɪ: &#FFFFFF%player%"
+  reload-success: "&#22FF00ᴋᴏɴꜰɪɢᴜʀᴀsʏᴏɴ ʏᴇɴɪʟᴇɴᴅɪ."
+  reset-success: "&#22FF00ᴠᴇʀɪ sɪꜰɪʀʟᴀɴᴅɪ: &#FFFFFF%player%"
+  reset-notify: "&#FFFFFFɢᴜɴʟᴜᴋ ᴏᴅᴜʟ ᴠᴇʀɪɴ sɪꜰɪʀʟᴀɴᴅɪ."
+  usage-reset: "&#FFFFFFᴋᴜʟʟᴀɴɪᴍ: /ɢᴜɴʟᴜᴋᴏᴅᴜʟ sɪꜰɪʀʟᴀ <ᴏʏᴜɴᴄᴜ>"
+  usage-add-item: "&#FFFFFFᴋᴜʟʟᴀɴɪᴍ: /ɢᴜɴʟᴜᴋᴏᴅᴜʟ ɪᴛᴇᴍᴇᴋʟᴇ <ɢᴜɴ>"
+  usage-add-command: "&#FFFFFFᴋᴜʟʟᴀɴɪᴍ: /ɢᴜɴʟᴜᴋᴏᴅᴜʟ ᴋᴏᴍᴜᴛᴇᴋʟᴇ <ɢᴜɴ> <ᴋᴏᴍᴜᴛ>"
+  item-in-hand-required: "&#FFFFFFᴇʟɪɴᴅᴇ ʙɪʀ ɪᴛᴇᴍ ᴏʟᴍᴀʟɪ."
+  add-item-success: "&#22FF00ɢᴜɴ &#FFFFFF%day% &#22FF00ᴏᴅᴜʟᴜɴᴇ ᴇʟᴅᴇᴋɪ ɪᴛᴇᴍ ᴇᴋʟᴇɴᴅɪ."
+  add-command-success: "&#22FF00ɢᴜɴ &#FFFFFF%day% &#22FF00ᴏᴅᴜʟᴜɴᴇ ᴋᴏᴍᴜᴛ ᴇᴋʟᴇɴᴅɪ."
+  invalid-day: "&#FFFFFFɢᴜɴ ᴅᴇɢᴇʀɪ ᴘᴏᴢɪᴛɪꜰ sᴀʏɪ ᴏʟᴍᴀʟɪ."
+  menu-click-blocked: "&#FFFFFFʙᴜ ɢᴜɴᴇ ʜᴇɴᴜᴢ ᴛɪᴋʟᴀʏᴀᴍᴀᴢsɪɴ."
+
+notifications:
+  claim-title:
+    enabled: true
+    title: "&#22FF00&lɢᴜɴʟᴜᴋ ᴏᴅᴜʟ"
+    subtitle: "&#FFFFFF%day%. ɢᴜɴ ᴏᴅᴜʟᴜɴᴜ ᴀʟᴅɪɴ"
+    fade-in: 10
+    stay: 50
+    fade-out: 10
+  claim-actionbar:
+    enabled: true
+    message: "&#22FF00ɢᴜɴʟᴜᴋ ᴏᴅᴜʟ ᴀʟɪɴᴅɪ: &#FFFFFF%day%"
+  join-ready-actionbar:
+    enabled: true
+    delay-ticks: 40
+    message: "&#22FF00ɢᴜɴʟᴜᴋ ᴏᴅᴜʟᴜɴ ʜᴀᴢɪʀ. &#FFFFFF/gunlukodul"
+
+  claim-sound:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 1.0
+    pitch: 1.0

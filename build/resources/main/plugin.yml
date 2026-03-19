@@ -1,0 +1,15 @@
+name: aGunlukOdul
+version: '1.0'
+main: dev.gthebest.aGunlukOdul.AGunlukOdul
+api-version: '1.21'
+authors: [ GTheBest_ ]
+softdepend: [ PlaceholderAPI ]
+commands:
+  dailyreward:
+    aliases: [ daily, gunlukodul ]
+    description: Opens the daily reward menu.
+permissions:
+  agunlukodul.admin:
+    default: op
+  agunlukodul.open.others:
+    default: op

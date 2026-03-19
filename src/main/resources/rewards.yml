@@ -1,0 +1,60 @@
+rewards:
+  1:
+    commands:
+      - "say %player% ilk gunluk odulunu aldi."
+    items:
+      1:
+        material: DIAMOND
+        amount: 2
+        name: "&#55d6ff&lBaslangic Elmasi"
+  2:
+    commands:
+      - "eco give %player% 500"
+    items:
+      1:
+        material: GOLDEN_APPLE
+        amount: 3
+        name: "&#ffd166Altin Elma Paketi"
+  3:
+    commands:
+      - "crate key give %player% vote 1"
+    items:
+      1:
+        material: EXPERIENCE_BOTTLE
+        amount: 16
+        name: "&#8ecae6XP Siseleri"
+  4:
+    commands:
+      - "lp user %player% permission settemp kit.vip true 1d"
+    items:
+      1:
+        material: EMERALD
+        amount: 5
+        name: "&#06d6a0Zumrut Odulu"
+  5:
+    commands:
+      - "give %player% minecraft:totem_of_undying 1"
+    items:
+      1:
+        material: TOTEM_OF_UNDYING
+        amount: 1
+        name: "&#ef476fTotem"
+        glow: true
+  6:
+    commands:
+      - "minecraft:effect give %player% speed 60 1 true"
+    items:
+      1:
+        material: FIREWORK_ROCKET
+        amount: 16
+        name: "&#ff9f1cRoket Seti"
+  7:
+    commands:
+      - "say %player% 7 gunluk seriyi tamamladi."
+      - "eco give %player% 2500"
+    items:
+      1:
+        material: NETHERITE_INGOT
+        amount: 1
+        name: "&#8338ecHaftalik Buyuk Odul"
+        glow: true
